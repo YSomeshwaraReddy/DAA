@@ -29,4 +29,5 @@ for k in range(n):
 
 print("\nShortest distance matrix:")
 for row in dist:
-    print(*["INF" if x == INF else x for x in row])
+    print(*["INF" if x == INF else x for x in row]) 
+    
